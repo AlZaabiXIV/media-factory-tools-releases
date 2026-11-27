@@ -5,12 +5,13 @@
 <h1 align="center">The Media Factory Tools</h1>
 
 <p align="center"><b>One link in. Everything you need out.</b><br>
-Download, split, caption and convert videos on your own PC. Free for Windows, by Sinistero.</p>
+Download, split, caption and convert videos on your PC and your phone. By Sinistero.<br>
+<b>🔜 Coming soon: version 1.0</b></p>
 
 <p align="center">
   <a href="https://alzaabixiv.github.io/media-factory-tools/"><b>🌐 Official website</b></a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/AlZaabiXIV/media-factory-tools-releases/releases/latest"><b>⬇️ Download the latest version</b></a>
+  <a href="mailto:sinistero.digital.co@gmail.com?subject=Tell%20me%20when%20The%20Media%20Factory%20Tools%201.0%20is%20out"><b>✉️ Tell me when it's out</b></a>
 </p>
 
 ---
@@ -26,30 +27,28 @@ Download, split, caption and convert videos on your own PC. Free for Windows, by
 
 **Also included:** a browser extension for Chrome, Edge and Brave (a Download bar on videos, with your own sign-ins), an AI upscaler (Real-ESRGAN), and automatic updates.
 
-## Download and install (Windows 10 and 11, 64-bit)
+**📱 MFT Mobile (Android):** Share → MFT from Instagram, TikTok, YouTube or X, see every photo and video of a post in three boxes, and download to your phone or straight to your PC, at home or from anywhere.
 
-1. Open the [latest release](https://github.com/AlZaabiXIV/media-factory-tools-releases/releases/latest) and download **`TheMediaFactoryTools-Setup-X.exe`** (under *Assets*).
-2. Run it. If Windows says **“Windows protected your PC”**, click **More info → Run anyway** (the installer isn't code-signed yet).
-3. Pick the AI extras you want. The disk space page shows your free space next to what's needed.
-4. Click **Install**. The app opens by itself and, from then on, updates itself: when a new version is out it shows what's new with **Update now**.
+## When can I get it?
 
-Needs about 1 GB of free space (more for the optional AI extras). An NVIDIA graphics card makes captions faster, but any PC works.
+MFT is in its final round of testing. Version 1.0 comes to Windows and Android first; the download links appear here and on the website the moment it's out.
 
 | Platform | Status |
 |---|---|
-| 🪟 Windows 10 / 11 | ✅ [Available](https://github.com/AlZaabiXIV/media-factory-tools-releases/releases/latest) |
-| 🤖 Android 10+ (MFT Mobile) | 🔜 Arrives with the next stable version (the `MFT-X.apk` file under *Assets*) |
+| 🪟 Windows 10 / 11 (64-bit) | 🔜 Coming soon |
+| 🤖 Android 10+ (MFT Mobile) | 🔜 Coming soon |
+| 🍎 iPhone and iPad | 🔜 Coming soon (after Windows and Android) |
 
 ## Good to know
 
-- Everything runs on your PC. Nothing you edit is uploaded anywhere.
-- Your files go to **Videos › The Media Factory Tools** (change it in Settings).
+- Everything runs on your own devices. Nothing you edit is uploaded anywhere.
+- Your files go to **Downloads › The Media Factory Tools**, sorted into site › account folders (change it in Settings).
 - Services that lock their videos (DRM), such as Netflix, Disney+ and OSN+, can't be downloaded.
 - Only download videos you own, that are Creative Commons, or that the creator allows.
 
 ## About this page
 
-This repository only holds the finished, stable releases and their notes. Videos, announcements and everything else
+This repository will hold the finished, stable releases and their notes, starting with version 1.0. Videos, announcements and everything else
 are on the **[official website](https://alzaabixiv.github.io/media-factory-tools/)**.
 
 ## Contact us
